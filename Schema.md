@@ -24,14 +24,11 @@
 | `address`            | string    | not null                       |
 | `latitude`           | float     | not null                       |
 | `longitude`          | float     | not null                       |
-| `category_id`        | bigint    | not null, indexed, foreign key |
+| `category`           | string    | not null                       |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
-+ `category_id` references `categories`
-+ index on `category_id`
 + `has_many reviews`
-+ `belongs_to category`
   
 ## `reviews`
 | column name       | data type | details                        |
@@ -50,13 +47,3 @@
 + index on `business_id`
 + `belongs_to user`
 + `belongs_to business`
-
-## `categories`
-| column name       | data type | details                        |
-|:------------------|:---------:|:-------------------------------|
-| `id`              | bigint    | not null, primary key          |
-| `name`            | string    | not null                       |      
-| `created_at`      | datetime  | not null                       |
-| `updated_at`      | datetime  | not null                       |
-
-+ `has_many businesses`
