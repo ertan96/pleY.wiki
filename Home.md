@@ -2,5 +2,7 @@ Welcome to the pleY wiki!
 
 # pleY Design Documents
 
+pleY, a Yelp clone, is a crowd-sourced local business review and social networking site that allows users to submit a review of products or services on a rating of one to five stars.
+
 + [Feature List](https://github.com/ertan96/pleY/wiki/Feature-List)
 + [Schema](https://github.com/ertan96/pleY/wiki/Schema)
