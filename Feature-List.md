@@ -1,7 +1,5 @@
 #  Feature List
 
-pleY, a Yelp clone, is a crowd-sourced local business review and social networking site that allows users to submit a review of products or services on a rating of one to five stars.
-
 ### 1. Hosting (06/16/2023)
 
 ### 2. New account creation, login, and guest/demo login (06/17, 2 days)
