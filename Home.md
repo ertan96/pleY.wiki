@@ -6,4 +6,5 @@ Welcome to the pleY wiki!
 
 + [Feature List](https://github.com/ertan96/pleY/wiki/Feature-List)
 + [Schema](https://github.com/ertan96/pleY/wiki/Schema)
-+ 
++ [Sample State](https://github.com/ertan96/pleY/wiki/Sample-State)
++ [Frontend routes and components](https://github.com/ertan96/pleY/wiki/Frontend-Routes)
