@@ -4,12 +4,14 @@
         users: {
             1: {
                 id: 1,
-                username: "johndoe",
+                first_name: "John",
+                last_name_initial: "D",
                 email: "johndoe@example.com"
             },
             2: {
                 id: 2,
-                username: "janedoe",
+                first_name: "Jane",
+                last_name_initial: "D",
                 email: "janedoe@example.com"
             }
         },
