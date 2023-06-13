@@ -12,8 +12,8 @@
   * `BusinessForm` - User can add a new business
 + `/businesses/:businessId`
   * `BusinessShow` - Business show page with business info, google maps, reviews, ratings, users can create reviews/ratings
-+ `/reviews/new`
-  * `ReviewForm` - User can add a new review/rating
++ `/businesses/:businessId/reviews/new`
+  * `ReviewForm` - User can add a new review/rating for a business
 + `/reviews/:reviewId/edit`
   * `ReviewForm` - User can edit an existing review/rating
 + `/search`
