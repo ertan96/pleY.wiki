@@ -4,7 +4,7 @@
 + `GET /` - `StaticPagesController#FrontendIndex`
 
 ### `Users`
-+ `GET /api/users/:userId` - Returns the user information for a specific user
++ `GET /api/users/:id` - Returns the user information for a specific user
 + `POST /api/users` - Sign up
 
 ### `Session`
@@ -14,13 +14,13 @@
 
 ### `Businesses`
 + `GET /api/businesses` - Returns a list of businesses
-+ `GET /api/businesses/:businessId` - Returns information about a specific business, along with the reviews
++ `GET /api/businesses/:id` - Returns information about a specific business, along with the reviews
 + `POST /api/businesses` - Creates a new business
-+ `PATCH /api/businesses/:businessId` - Edit information of a specific business
-+ `DELETE /api/businesses/:businessId` - Deletes a specific business
++ `PATCH /api/businesses/:id` - Edit information of a specific business
++ `DELETE /api/businesses/:id` - Deletes a specific business
 
 ### `Reviews`
-+ `GET /api/businesses/:businessId/reviews` - Returns a list of reviews for a specific business
-+ `POST /api/businesses/:businessId/reviews` - Creates a new review for a specific business
-+ `PATCH /api/reviews/:reviewId` - Updates information of a specific review
-+ `DELETE /api/reviews/:reviewId` - Deletes a specific review
++ `GET /api/reviews` - Returns a list of reviews for a specific business
++ `POST /api/reviews` - Creates a new review for a specific business
++ `PATCH /api/reviews/:id` - Updates information of a specific review
++ `DELETE /api/reviews/:id` - Deletes a specific review
