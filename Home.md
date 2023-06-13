@@ -8,3 +8,4 @@ Welcome to the pleY wiki!
 + [Schema](https://github.com/ertan96/pleY/wiki/Schema)
 + [Sample State](https://github.com/ertan96/pleY/wiki/Sample-State)
 + [Frontend routes and components](https://github.com/ertan96/pleY/wiki/Frontend-Routes)
++ [Backend Routes](https://github.com/ertan96/pleY/wiki/Backend-Routes)
