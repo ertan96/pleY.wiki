@@ -7,7 +7,7 @@
 + `/signup`
   * `SessionForm` - Users can create new account
 + `/users/:userId`
-  *`UserShow` - User show page with all their reviews
+  * `UserShow` - User show page with all their reviews
 + `/businesses/new`
   * `BusinessForm` - User can add a new business
 + `/businesses/:businessId`
