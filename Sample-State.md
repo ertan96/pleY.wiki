@@ -4,14 +4,14 @@
         users: {
             1: {
                 id: 1,
-                first_name: "John",
-                last_name_initial: "D",
+                firstName: "John",
+                lastNameInitial: "D",
                 email: "johndoe@example.com"
             },
             2: {
                 id: 2,
-                first_name: "Jane",
-                last_name_initial: "D",
+                firstName: "Jane",
+                lastNameInitial: "D",
                 email: "janedoe@example.com"
             }
         },
@@ -40,15 +40,15 @@
                 id: 1,
                 body: "Great food!",
                 rating: 5,
-                user_id: 1,
-                business_id: 1,
+                userId: 1,
+                businessId: 1,
             },
             2: {
                 id: 2,
                 body: "Some decent Sushi.",
                 rating: 3,
-                user_id: 2,
-                business_id: 2,
+                userId: 2,
+                businessId: 2,
             }
         }
     },
